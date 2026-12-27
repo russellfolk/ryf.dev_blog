@@ -1,9 +1,18 @@
 ---
 const today = new Date();
+const startYear = 2026;
+const currentYear = new Date().getFullYear();
+const copyrightYears =
+	startYear === currentYear
+		? `${startYear}`
+		: `$({startYear}&ndash;${currentYear}`;
 ---
 
 <footer>
-	&copy; {today.getFullYear()} Russell Y Folk. All rights reserved.
+	Copyright &copy; {copyrightYears} Russell Y Folk. All rights reserved.
+	<br />
+	Unless otherwise noted, code examples are licensed under the 
+	BSD 3-Clause License.
 	<div class="social-links">
 		<a href="https://m.webtoo.ls/@astro" target="_blank">
 			<span class="sr-only">Follow Astro on Mastodon</span>
