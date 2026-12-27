@@ -4,6 +4,12 @@ description: >-
     I'm finally getting around to attempt to write and start actually documenting 
     thoughts and things I discover / learn in the development realm.
 pubDate: 2026-12-25T20:00:00-07:00
+heroImage: '../../assets/hello-world-christmas.png'
+heroImageAlt: >-
+    A MacBook displaying Hello World beside a Christmas tree and
+    steaming hot cocoa topped with whipped cream, chocolate sprinkles,
+    and a cinnamon stick, overlooking Albuquerque and the snow-capped
+    Sandia Mountains.
 draft: false
 ---
 
