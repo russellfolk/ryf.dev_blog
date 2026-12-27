@@ -1,14 +1,31 @@
 ---
 import { type CollectionEntry, getCollection, render } from 'astro:content';
-import BlogPost from '../../layouts/BlogPost.astro';
+import BlogPost from '../layouts/BlogPost.astro';
 
 export async function getStaticPaths() {
 	const posts = await getCollection('blog');
+
+	const reserved = new Set([
+		'about',
+		'blog',
+		'index',
+		'rss.xml',
+	]);
+
+	for (const { id } of posts) {
+		if (reserved.has(id) || id.includes('/')) {
+			throw new Error(
+				`Invalid or reserved post slug: ${id}`
+			);
+		}
+	}
+
 	return posts.map((post) => ({
 		params: { slug: post.id },
 		props: post,
 	}));
 }
+
 type Props = CollectionEntry<'blog'>;
 
 const post = Astro.props;
