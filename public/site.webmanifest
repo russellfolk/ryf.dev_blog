@@ -1,0 +1,24 @@
+{
+    "name": "RYF — Engineering for Tomorrow",
+    "short_name": "RYF",
+    "description": "Solutions • Systems • Intelligence",
+    "icons": [
+        {
+            "src": "/web-app-manifest-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/web-app-manifest-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        }
+    ],
+    "theme_color": "#061728",
+    "background_color": "#061728",
+    "display": "browser",
+    "start_url": "/",
+    "scope": "/"
+}
