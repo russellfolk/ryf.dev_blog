@@ -1,9 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 128 128">
-    <path d="M50.4 78.5a75.1 75.1 0 0 0-28.5 6.9l24.2-65.7c.7-2 1.9-3.2 3.4-3.2h29c1.5 0 2.7 1.2 3.4 3.2l24.2 65.7s-11.6-7-28.5-7L67 45.5c-.4-1.7-1.6-2.8-2.9-2.8-1.3 0-2.5 1.1-2.9 2.7L50.4 78.5Zm-1.1 28.2Zm-4.2-20.2c-2 6.6-.6 15.8 4.2 20.2a17.5 17.5 0 0 1 .2-.7 5.5 5.5 0 0 1 5.7-4.5c2.8.1 4.3 1.5 4.7 4.7.2 1.1.2 2.3.2 3.5v.4c0 2.7.7 5.2 2.2 7.4a13 13 0 0 0 5.7 4.9v-.3l-.2-.3c-1.8-5.6-.5-9.5 4.4-12.8l1.5-1a73 73 0 0 0 3.2-2.2 16 16 0 0 0 6.8-11.4c.3-2 .1-4-.6-6l-.8.6-1.6 1a37 37 0 0 1-22.4 2.7c-5-.7-9.7-2-13.2-6.2Z" />
-    <style>
-        path { fill: #000; }
-        @media (prefers-color-scheme: dark) {
-            path { fill: #FFF; }
-        }
-    </style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>RYF favicon</title>
+<defs>
+ <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f7fbff"/><stop offset=".48" stop-color="#d1d9e0"/><stop offset="1" stop-color="#9aafc1"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#70eaff"/><stop offset="1" stop-color="#1685ed"/></linearGradient>
+</defs>
+<rect x="2" y="2" width="60" height="60" rx="12" fill="#061728" stroke="#2ea3ff" stroke-width="2"/>
+<!-- Continuous orbit, aligned with the star's lateral tips. -->
+<path d="M16 28 Q35 16 48 18 Q60 18 57 25 Q56 27 54 28" fill="none" stroke="#38bfff" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M48 7 49.2 17.1 54 18.5 49.4 19.6 50.7 24 48 21.1 45.3 24 46.6 19.6 42 18 46.8 17.1Z" fill="#a8eaff"/>
+<!-- Blue left arm of Y. -->
+<path d="M26 30H32L37.5 36 33.5 40Z" fill="url(#blue)"/>
+<g fill="url(#silver)">
+<path d="M13 30H23Q30 30 28 36Q27 40 22 41L27 48H20L15 41H13L9 48H3.8L12 36H21Q24 36 24 34H10Z"/>
+<!-- Shared diagonal stem for Y and F; two F bars. -->
+<path d="M26 48 44 30H60L56 35H46L43 38H54L50 42H39L33 48Z"/>
+</g>
 </svg>
