@@ -9,6 +9,7 @@
 [Jupiter Broadcasting](https://www.jupiterbroadcasting.com)
 [OPNsense](https://opnsense.org)
 [Proxmox](https://www.proxmox.com/en/)
+[Raspberry Pi](https://www.raspberrypi.com)
 [`ssh`](https://www.cloudflare.com/learning/access-management/what-is-ssh/)
 [Technitium DNS Server](https://technitium.com/dns/)
 [TechSNAP podcast](https://techsnap.systems)
