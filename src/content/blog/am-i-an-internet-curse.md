@@ -10,7 +10,7 @@ heroImageAlt: >-
     a cable modem, firewall, and Circle K Polar Pop on a
     Western leather desk mat, overlooking pecan orchards
     and the Franklin Mountains at sunrise in West Texas.
-draft: true
+draft: false
 ---
 
 ## First off, Merry Post-Christmas! 🎅🏻 🎄 🎁
