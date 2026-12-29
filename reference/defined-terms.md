@@ -9,7 +9,7 @@
 [Jupiter Broadcasting](https://www.jupiterbroadcasting.com)
 [OPNsense](https://opnsense.org)
 [Proxmox](https://www.proxmox.com/en/)
-[SSH](https://www.cloudflare.com/learning/access-management/what-is-ssh/)
+[`ssh`](https://www.cloudflare.com/learning/access-management/what-is-ssh/)
 [Technitium DNS Server](https://technitium.com/dns/)
 [TechSNAP podcast](https://techsnap.systems)
 [Yet Another Yogurt [`yay`]](https://github.com/jguer/yay)
