@@ -32,7 +32,7 @@ Ugh!  So, I run a maybe, possibly, rather intricate homelab setup—at least to 
 that matters is my "network brain", an [OPNsense](https://opnsense.org) firewall, and my 
 DNS server.  Getting to the firewall from my phone wasn't working, so getting to my 
 computer, I was able to 
-[SSH](https://www.cloudflare.com/learning/access-management/what-is-ssh/) in and set it 
+[`ssh`](https://www.cloudflare.com/learning/access-management/what-is-ssh/) in and set it 
 to reboot.  I wait a few moments, see that it's back up, and try again, still nothing… Oh 
 no… I finally look at the obvious… The problem it ALWAYS IS… 
 [DNS](https://aws.amazon.com/route53/what-is-dns/) (or the Domain Name System, if you are 
