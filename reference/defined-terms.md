@@ -9,6 +9,7 @@
 [`igc` driver](https://cgit.freebsd.org/src/tree/sys/dev/igc/if_igc.c?id=542f5d56317e94676cf19cb9d66207bf9a6b6758)
 [Jupiter Broadcasting](https://www.jupiterbroadcasting.com)
 [OPNsense](https://opnsense.org)
+[PostgreSQL](https://www.postgresql.org)
 [Proxmox](https://www.proxmox.com/en/)
 [Raspberry Pi](https://www.raspberrypi.com)
 [SmokePing](https://github.com/oetiker/SmokePing)
