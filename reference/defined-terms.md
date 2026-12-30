@@ -18,3 +18,4 @@
 [TechSNAP podcast](https://techsnap.systems)
 [UniFi](https://ui.com)
 [Yet Another Yogurt [`yay`]](https://github.com/jguer/yay)
+[Z File System (`ZFS`)](https://docs.freebsd.org/en/books/handbook/zfs/)
