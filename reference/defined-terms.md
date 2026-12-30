@@ -1,6 +1,8 @@
+[Allan Jude](https://allanjude.com)
 [Arch Linux](https://archlinux.org)
 [Arch User Repository (AUR)](https://wiki.archlinux.org/title/Arch_User_Repository)
 [BSD hypervisor (`bhyve`)](https://bhyve.org)
+[BSD Now](https://www.bsdnow.tv/)
 [Dan Langille](https://www.langille.org)
 [DNS](https://aws.amazon.com/route53/what-is-dns/)
 [.NET (pronounced dotnet)](https://dotnet.microsoft.com/en-us/)
@@ -19,3 +21,4 @@
 [UniFi](https://ui.com)
 [Yet Another Yogurt [`yay`]](https://github.com/jguer/yay)
 [Z File System (`ZFS`)](https://docs.freebsd.org/en/books/handbook/zfs/)
+[2.5 Admins](https://2.5admins.com)
